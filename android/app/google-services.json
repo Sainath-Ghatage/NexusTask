@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "151201003962",
+    "project_id": "nexustask-af9c1",
+    "storage_bucket": "nexustask-af9c1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:151201003962:android:af79dd708e399f23c1c583",
+        "android_client_info": {
+          "package_name": "com.example.nexustask"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAp8Z4De_o1N6sbXVFVkrpejOfkoDOtfNk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

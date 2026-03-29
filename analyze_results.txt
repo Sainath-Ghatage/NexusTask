@@ -1,0 +1,6 @@
+Analyzing nexustask...                                          
+
+   info - Unnecessary use of multiple underscores - lib\screens\dashboard_screen.dart:240:33 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\screens\task_history_screen.dart:99:35 - unnecessary_underscores
+
+2 issues found. (ran in 5.0s)

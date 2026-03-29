@@ -1,0 +1,12 @@
+Analyzing nexustask...                                          
+
+   info - Don't invoke 'print' in production code - lib\main.dart:17:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\task_provider.dart:42:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\task_provider.dart:46:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\firebase_service.dart:28:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\firebase_service.dart:40:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\notification_service.dart:12:7 - avoid_print
+  error - The named parameter 'settings' is required, but there's no corresponding argument - lib\services\notification_service.dart:19:31 - missing_required_argument
+  error - The named parameter 'initializationSettings' isn't defined - lib\services\notification_service.dart:19:42 - undefined_named_parameter
+   info - Don't invoke 'print' in production code - lib\services\notification_service.dart:23:7 - avoid_print
+
